@@ -1,0 +1,6 @@
+.env
+.strava_tokens.json
+__pycache__/
+*.py[cod]
+.venv/
+venv/
